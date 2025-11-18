@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: url("fondo.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #c4f7e5;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 20px;
+  font-size: 14px;
+}
+
+nav a {
+  color: #c4f7e5;
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+nav a:hover {
+  opacity: 1;
+}
+
+.hero {
+  text-align: center;
+  padding: 120px 20px 60px 20px;
+}
+
+.hero h1 {
+  font-size: 80px;
+  margin: 0;
+  line-height: 1;
+}
+
+.hero p {
+  margin-top: 20px;
+  font-size: 14px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 340px;
+  height: 320px;
+  background: #fff;
+  border-radius: 30px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 70px;
+  margin-top: 100px;
+  color: #a9e8d1;
+}
+
+footer {
+  margin-top: 100px;
+  padding: 40px;
+  display: flex;
+  justify-content: space-around;
+  font-size: 14px;
+  background: #1c2d29;
+}
+
+footer a {
+  color: #a9e8d1;
+  text-decoration: none;
+}

@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #000;
+}
+
+/* --- CONTENEDOR PRINCIPAL --- */
+.contenedor {
+  display: flex;
+  justify-content: center;
+  padding: 80px 40px;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+/* --- COLUMNA IZQUIERDA --- */
+.left {
+  max-width: 500px;
+}
+
+.left h1 {
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.left p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* --- COLUMNA DERECHA (FONDO AMARILLO) --- */
+.right {
+  background: #f4c400;
+  padding: 40px;
+  border-radius: 4px;
+  max-width: 480px;
+}
+
+.right h2 {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.right p {
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.right ul {
+  margin-bottom: 30px;
+  list-style: none;
+  padding-left: 0;
+}
+
+.right ul li {
+  font-size: 15px;
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 22px;
+}
+
+.right ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  font-size: 14px;
+}
+
+/* --- BOTONES --- */
+.botones {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 20px;
+  background: #fff;
+  border: 2px solid #000;
+  color: #000;
+  font-size: 13px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.btn-negro {
+  background: #000;
+  color: #fff;
+}
+
+/* --- FRASE INFERIOR --- */
+.frase {
+  background: #1a1a1a;
+  color: white;
+  text-align: center;
+  padding: 140px 20px;
+  margin-top: 80px;
+}
+
+.frase h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.frase p {
+  font-size: 14px;
+  opacity: 0.8;
+}
